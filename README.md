@@ -166,21 +166,12 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 !-->
 
-## 🐍 Contribution Animation
+## 💀 Hacker Terminal Animation
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
-
-</div>
-
-
-## 💀 Hacker Animation
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00FF00&center=true&vCenter=true&width=600&lines=Initializing+Cyber+Security+System...;Scanning+Networks...;Analyzing+Vulnerabilities...;Access+Granted+%3E+Root;Think+Like+a+Hacker+%F0%9F%94%A5" />
-
+  <img src="assets/hacker-terminal.gif"
+       width="800"
+       alt="Hacker Terminal Animation"/>
 </div>
 
 
