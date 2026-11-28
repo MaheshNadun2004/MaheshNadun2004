@@ -169,9 +169,11 @@ Learn web application security and document vulnerabilities in controlled, autho
 ## 💀 Hacker Terminal Animation
 
 <div align="center">
-  <img src="assets/hacker-terminal.gif"
-       width="800"
-       alt="Hacker Terminal Animation"/>
+
+<img src="https://raw.githubusercontent.com/MaheshNadun2004/MaheshNadun2004/main/All/hacker_terminal_animation.gif"
+     width="800"
+     alt="Hacker Terminal Animation"/>
+
 </div>
 
 
