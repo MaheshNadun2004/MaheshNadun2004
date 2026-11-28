@@ -175,6 +175,14 @@ Learn web application security and document vulnerabilities in controlled, autho
 </div>
 
 ---
+## 💻 Hacking Animation
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/3o7qDEq2bMbcbPRQ2c/giphy.gif" width="500" alt="Hacking Animation"/>
+
+</div>
+---
 
 ## 🔗 Connect With Me
 
