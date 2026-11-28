@@ -168,9 +168,20 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 ## 🐍 Contribution Animation
 
-<h2 align="center">💻 TERMINAL ACCESS</h2>
 <div align="center">
-<img src="https://media.giphy.com/media/26n6WywJyh39n1p5W/giphy.gif" width="600">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## 🛡️ Security Operations Center
+
+<div align="center">
+
+<img src="YOUR_SOC_ANIMATION_LINK_HERE" width="100%" alt="SOC Security Monitoring Animation"/>
+
 </div>
 
 ## 🔗 Connect With Me
