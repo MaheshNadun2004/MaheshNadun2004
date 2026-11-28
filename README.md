@@ -174,13 +174,6 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 </div>
 
-## 🛡️ Security Operations Center
-
-<div align="center">
-
-<img src="YOUR_SOC_ANIMATION_LINK_HERE" width="100%" alt="SOC Security Monitoring Animation"/>
-
-</div>
 
 ## 🔗 Connect With Me
 
