@@ -172,17 +172,11 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
 
-</div>
+<br/>
 
----
-## 💻 Hacking Animation
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/3o7qDEq2bMbcbPRQ2c/giphy.gif" width="500" alt="Hacking Animation"/>
+<img src="https://media.giphy.com/media/3o7qDEq2bMbcbPRQ2c/giphy.gif" width="500" alt="Hacking animation"/>
 
 </div>
----
 
 ## 🔗 Connect With Me
 
