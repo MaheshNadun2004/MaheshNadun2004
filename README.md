@@ -175,6 +175,16 @@ Learn web application security and document vulnerabilities in controlled, autho
 </div>
 
 
+## 💀 Hacker Animation
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00FF00&center=true&vCenter=true&width=600&lines=Initializing+Cyber+Security+System...;Scanning+Networks...;Analyzing+Vulnerabilities...;Access+Granted+%3E+Root;Think+Like+a+Hacker+%F0%9F%94%A5" />
+
+</div>
+
+
+
 ## 🔗 Connect With Me
 
 <div align="center">
