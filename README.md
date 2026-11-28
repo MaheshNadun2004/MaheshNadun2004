@@ -168,41 +168,11 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 ## 🐍 Contribution Animation
 
-<h2 align="center">💻 Cybersecurity Terminal</h2>
-
 <div align="center">
 
-```text
-┌──(mahesh㉿kali)-[~]
-└─$ whoami
-Mahesh Nadun | Cybersecurity Learner
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
 
-┌──(mahesh㉿kali)-[~]
-└─$ cat focus.txt
-[+] Network Security
-[+] Penetration Testing
-[+] Security Operations
-
-┌──(mahesh㉿kali)-[~]
-└─$ tools --list
-[+] Nmap · Wireshark · Burp Suite
-[+] Metasploit · Kali Linux
-[+] Python · Java · Networking
-
-┌──(mahesh㉿kali)-[~]
-└─$ scan --network
-[*] Analyzing network traffic...
-[*] Checking vulnerabilities...
-[+] Scan completed successfully!
-
-┌──(mahesh㉿kali)-[~]
-└─$ echo "MISSION"
-Learn • Hack • Secure • Repeat 🔐
-
-┌──(mahesh㉿kali)-[~]
-└─$ <span style="color:#00ff88">_</span>
-
----
+</div>
 
 ## 🛡️ Security Operations Center
 
