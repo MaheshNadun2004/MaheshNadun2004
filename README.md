@@ -168,14 +168,9 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 ## 🐍 Contribution Animation
 
+<h2 align="center">💻 TERMINAL ACCESS</h2>
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
-
-<br/>
-
-<img src="https://media.giphy.com/media/3o7qDEq2bMbcbPRQ2c/giphy.gif" width="500" alt="Hacking animation"/>
-
+<img src="https://media.giphy.com/media/26n6WywJyh39n1p5W/giphy.gif" width="600">
 </div>
 
 ## 🔗 Connect With Me
