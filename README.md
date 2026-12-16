@@ -3,13 +3,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:082f49,100:00F7FF&height=220&section=header&text=MAHESH%20NADUN&fontSize=42&fontColor=00F7FF&fontAlignY=35&desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING&descSize=16&descAlignY=55&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:020617,35:0C1B3A,70:075985,100:00F7FF&height=230&section=header&text=MAHESH%20NADUN&fontSize=45&fontColor=00F7FF&fontAlignY=38&desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING&descSize=16&descAlignY=58&animation=fadeIn" alt="Cybersecurity Header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Penetration+Tester;Cybersecurity+Enthusiast+%F0%9F%94%90;Learning+Ethical+Hacking;Exploring+Network+Security;Learn+%E2%80%A2+Practice+%E2%80%A2+Secure" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Penetration+Tester;Cybersecurity+Enthusiast+%F0%9F%94%90;Learning+Ethical+Hacking;Exploring+Network+Security;Learn+%E2%80%A2+Practice+%E2%80%A2+Secure" alt="Typing animation"/>
 
 <br>
-
-
 
 </div>
 
@@ -17,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="250" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" alt="Cybersecurity animation" />
+<img align="right" width="250" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" alt="Cybersecurity animation"/>
 
 - 🎓 BICT Undergraduate at the University of Vavuniya
 - 🔐 Aspiring Penetration Tester
@@ -55,37 +53,49 @@
 
 </div>
 
+---
+
 ## 💻 Programming Languages
 
-<p align="center">
-  <a href="https://www.python.org/" title="Python">
-    <img src="https://skillicons.dev/icons?i=python" width="55" alt="Python"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.java.com/" title="Java">
-    <img src="https://skillicons.dev/icons?i=java" width="55" alt="Java"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://en.cppreference.com/w/c" title="C">
-    <img src="https://skillicons.dev/icons?i=c" width="55" alt="C"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#">
-    <img src="https://skillicons.dev/icons?i=cs" width="55" alt="C#"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://isocpp.org/" title="C++">
-    <img src="https://skillicons.dev/icons?i=cpp" width="55" alt="C++"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
-    <img src="https://skillicons.dev/icons?i=html" width="55" alt="HTML5"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
-    <img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS3"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
-    <img src="https://skillicons.dev/icons?i=javascript" width="55" alt="JavaScript"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" title="MySQL">
-    <img src="https://skillicons.dev/icons?i=mysql" width="55" alt="MySQL"/>
-  </a>
-</p>
+<div align="center">
+
+<a href="https://www.python.org/" title="Python">
+<img src="https://skillicons.dev/icons?i=python" width="55" alt="Python"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.java.com/" title="Java">
+<img src="https://skillicons.dev/icons?i=java" width="55" alt="Java"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://en.cppreference.com/w/c" title="C">
+<img src="https://skillicons.dev/icons?i=c" width="55" alt="C"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#">
+<img src="https://skillicons.dev/icons?i=cs" width="55" alt="C#"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://isocpp.org/" title="C++">
+<img src="https://skillicons.dev/icons?i=cpp" width="55" alt="C++"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
+<img src="https://skillicons.dev/icons?i=html" width="55" alt="HTML5"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
+<img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS3"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
+<img src="https://skillicons.dev/icons?i=javascript" width="55" alt="JavaScript"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.mysql.com/" title="MySQL">
+<img src="https://skillicons.dev/icons?i=mysql" width="55" alt="MySQL"/>
+</a>
+
+</div>
 
 ---
 
@@ -125,46 +135,6 @@
 </div>
 
 ---
-<!--
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🔎 Network Reconnaissance Lab
-
-Practice network scanning and traffic analysis using Nmap and Wireshark in a controlled lab.
-
-**Tools:** Nmap · Wireshark · Kali Linux
-
-</td>
-<td width="50%">
-
-### 🐍 Python Security Tools
-
-Beginner-friendly Python scripts for networking, port scanning, and security automation.
-
-**Tools:** Python · Socket · Networking
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-### 🌐 Web Vulnerability Testing Lab
-
-Learn web application security and document vulnerabilities in controlled, authorized environments.
-
-**Focus:** OWASP Top 10 · Testing · Reporting
-
-</td>
-</tr>
-</table>
-
----
-
-!-->
 
 ## 💀 Hacker Terminal Animation
 
@@ -176,7 +146,7 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 </div>
 
-
+---
 
 ## 🔗 Connect With Me
 
@@ -185,9 +155,11 @@ Learn web application security and document vulnerabilities in controlled, autho
 <a href="https://github.com/MaheshNadun2004">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/maheshnadun2004/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="https://tryhackme.com/">
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
 </a>
@@ -196,10 +168,14 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 ---
 
+<!-- ═══════════════ CYBERPUNK FOOTER ═══════════════ -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:082f49,100:020617&height=120&section=footer&animation=fadeIn" alt="Animated footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:00F7FF,40:075985,75:0C1B3A,100:020617&height=130&section=footer&animation=fadeIn" alt="Cybersecurity Neon Footer"/>
 
 ### `💻 LEARN • PRACTICE • SECURE 🔐`
+
+<img src="https://img.shields.io/badge/SECURITY-FIRST-00F7FF?style=for-the-badge&labelColor=020617" alt="Security First"/>
 
 </div>
