@@ -1,14 +1,16 @@
-<!-- ═══════════════ CYBERSECURITY HEADER ═══════════════ -->
+
+<!-- ═══════════════ CYBERSECURITY PROFILE ═══════════════ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:082f49,100:00F7FF&height=220&section=header&text=MAHESH%20NADUN&fontSize=42&fontColor=00F7FF&fontAlignY=35&desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING&descSize=16&descAlignY=55&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,45:082f49,100:020617&height=220&section=header&text=MAHESH%20NADUN&fontSize=48&fontColor=00F7FF&fontAlignY=40&desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING&descSize=17&descAlignY=65&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Penetration+Tester;Cybersecurity+Enthusiast+%F0%9F%94%90;Learning+Ethical+Hacking;Exploring+Network+Security;Learn+%E2%80%A2+Practice+%E2%80%A2+Secure" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Penetration+Tester;Cybersecurity+Enthusiast;Learning+Ethical+Hacking;Exploring+Network+Security;Learn+%E2%80%A2+Practice+%E2%80%A2+Secure" alt="Typing animation"/>
 
 <br>
 
-
+<img src="https://img.shields.io/badge/STATUS-ACTIVELY%20LEARNING-00F7FF?style=for-the-badge&labelColor=020617" />
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-082f49?style=for-the-badge&labelColor=020617" />
 
 </div>
 
@@ -16,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="250" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" alt="Cybersecurity animation" />
+<img align="right" width="250" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" alt="Cybersecurity animation"/>
 
 - 🎓 BICT Undergraduate at the University of Vavuniya
 - 🔐 Aspiring Penetration Tester
@@ -54,37 +56,49 @@
 
 </div>
 
+---
+
 ## 💻 Programming Languages
 
-<p align="center">
-  <a href="https://www.python.org/" title="Python">
-    <img src="https://skillicons.dev/icons?i=python" width="55" alt="Python"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.java.com/" title="Java">
-    <img src="https://skillicons.dev/icons?i=java" width="55" alt="Java"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://en.cppreference.com/w/c" title="C">
-    <img src="https://skillicons.dev/icons?i=c" width="55" alt="C"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#">
-    <img src="https://skillicons.dev/icons?i=cs" width="55" alt="C#"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://isocpp.org/" title="C++">
-    <img src="https://skillicons.dev/icons?i=cpp" width="55" alt="C++"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
-    <img src="https://skillicons.dev/icons?i=html" width="55" alt="HTML5"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
-    <img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS3"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
-    <img src="https://skillicons.dev/icons?i=javascript" width="55" alt="JavaScript"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" title="MySQL">
-    <img src="https://skillicons.dev/icons?i=mysql" width="55" alt="MySQL"/>
-  </a>
-</p>
+<div align="center">
+
+<a href="https://www.python.org/" title="Python">
+<img src="https://skillicons.dev/icons?i=python" width="55" alt="Python"/>
+</a>
+&nbsp;
+<a href="https://www.java.com/" title="Java">
+<img src="https://skillicons.dev/icons?i=java" width="55" alt="Java"/>
+</a>
+&nbsp;
+<a href="https://en.cppreference.com/w/c" title="C">
+<img src="https://skillicons.dev/icons?i=c" width="55" alt="C"/>
+</a>
+&nbsp;
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#">
+<img src="https://skillicons.dev/icons?i=cs" width="55" alt="C#"/>
+</a>
+&nbsp;
+<a href="https://isocpp.org/" title="C++">
+<img src="https://skillicons.dev/icons?i=cpp" width="55" alt="C++"/>
+</a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
+<img src="https://skillicons.dev/icons?i=html" width="55" alt="HTML5"/>
+</a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
+<img src="https://skillicons.dev/icons?i=css" width="55" alt="CSS3"/>
+</a>
+&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
+<img src="https://skillicons.dev/icons?i=javascript" width="55" alt="JavaScript"/>
+</a>
+&nbsp;
+<a href="https://www.mysql.com/" title="MySQL">
+<img src="https://skillicons.dev/icons?i=mysql" width="55" alt="MySQL"/>
+</a>
+
+</div>
 
 ---
 
@@ -124,58 +138,68 @@
 </div>
 
 ---
-<!--
+
 ## 🚀 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
 <td width="50%">
 
-### 🔎 Network Reconnaissance Lab
+### 🔎 WiFi Network Scanner
 
-Practice network scanning and traffic analysis using Nmap and Wireshark in a controlled lab.
+A Python-based tool for discovering and analyzing available wireless networks.
 
-**Tools:** Nmap · Wireshark · Kali Linux
+**Technologies:** Python · Linux · Networking
 
 </td>
 <td width="50%">
 
-### 🐍 Python Security Tools
+### 🔐 ZIP Password Recovery Tool
 
-Beginner-friendly Python scripts for networking, port scanning, and security automation.
+A Python utility for recovering ZIP archive passwords through authorized testing.
 
-**Tools:** Python · Socket · Networking
+**Technologies:** Python · ZIP · Brute Force
 
 </td>
 </tr>
+
 <tr>
-<td colspan="2">
+<td width="50%">
 
-### 🌐 Web Vulnerability Testing Lab
+### 🌐 Java Network Port Scanner
 
-Learn web application security and document vulnerabilities in controlled, authorized environments.
+A Java-based network port scanning project for learning network security.
 
-**Focus:** OWASP Top 10 · Testing · Reporting
+**Technologies:** Java · Socket Programming
+
+</td>
+<td width="50%">
+
+### 🛡️ Cybersecurity Learning Journey
+
+A hands-on learning repository documenting cybersecurity concepts and practical exercises.
+
+**Focus:** Linux · Networking · Ethical Hacking
 
 </td>
 </tr>
 </table>
 
----
+</div>
 
-!-->
+---
 
 ## 💀 Hacker Terminal Animation
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MaheshNadun2004/MaheshNadun2004/main/All/hacker_terminal_animation.gif"
-     width="800"
-     alt="Hacker Terminal Animation"/>
+<img src="https://raw.githubusercontent.com/MaheshNadun2004/MaheshNadun2004/main/All/hacker_terminal_animation.gif" width="800" alt="Hacker Terminal Animation"/>
 
 </div>
 
-
+---
 
 ## 🔗 Connect With Me
 
@@ -184,9 +208,11 @@ Learn web application security and document vulnerabilities in controlled, autho
 <a href="https://github.com/MaheshNadun2004">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://www.linkedin.com/in/maheshnadun2004/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="https://tryhackme.com/">
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
 </a>
@@ -195,14 +221,26 @@ Learn web application security and document vulnerabilities in controlled, autho
 
 ---
 
+<!-- ═══════════════ CYBERPUNK FOOTER ═══════════════ -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:082f49,100:020617&height=120&section=footer&animation=fadeIn" alt="Animated footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:082f49,100:020617&height=100&section=footer&animation=fadeIn" alt="Cybersecurity footer"/>
 
-### `💻 LEARN • PRACTICE • SECURE 🔐`
+<img src="https://img.shields.io/badge/SYSTEM-LEARNING%20IN%20PROGRESS-00F7FF?style=for-the-badge&labelColor=020617" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/LEARN-020617?style=for-the-badge&logo=linux&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/PRACTICE-082f49?style=for-the-badge&logo=hackthebox&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/SECURE-020617?style=for-the-badge&logo=protonvpn&logoColor=00F7FF" />
+
+<br><br>
+
+<h3>
+<code>💻 LEARN • PRACTICE • SECURE 🔐</code>
+</h3>
+
+<sub>Building skills. Exploring security. Creating impact.</sub>
 
 </div>
-
-
-
-Methana me header eke footer ekethiyana image animetin eka tikak como. eka venas karala match vena ekka denna
